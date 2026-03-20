@@ -1,0 +1,44 @@
+[
+  {
+    "url": "http://127.0.0.1:8004/embed",
+    "concurrent": 5,
+    "requests": 100,
+    "warmup": 10,
+    "max_length": 128,
+    "normalize": true,
+    "latency_ms": {
+      "p50": 13.390291976975277,
+      "p95": 18.171872547827657,
+      "p99": 21.88309364311863,
+      "avg": 13.565542864380404
+    },
+    "throughput": {
+      "reqs_per_s": 359.84609294737004
+    },
+    "elapsed_s": 0.2778965840116143,
+    "server_resources": {
+      "rss_peak_mb": null
+    }
+  },
+  {
+    "url": "http://127.0.0.1:8004/embed",
+    "concurrent": 30,
+    "requests": 100,
+    "warmup": 10,
+    "max_length": 128,
+    "normalize": true,
+    "latency_ms": {
+      "p50": 91.1360415047966,
+      "p95": 115.72748955804855,
+      "p99": 118.04903079522776,
+      "avg": 86.94571424042806
+    },
+    "throughput": {
+      "reqs_per_s": 321.88495833961616
+    },
+    "elapsed_s": 0.3106699999771081,
+    "server_resources": {
+      "rss_peak_mb": null
+    }
+  }
+]

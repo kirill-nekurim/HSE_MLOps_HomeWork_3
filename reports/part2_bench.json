@@ -1,0 +1,122 @@
+[
+  {
+    "batch_size": 1,
+    "n_requests": 10,
+    "n_warmup": 3,
+    "max_length": 128,
+    "normalize": true,
+    "url": "http://127.0.0.1:8003/embed",
+    "latency_ms": {
+      "p50": 4.609937488567084,
+      "p90": 4.867692023981363,
+      "p99": 5.039457064121962,
+      "avg": 4.578520805807784
+    },
+    "throughput": {
+      "texts_per_s": 217.09515803093547,
+      "reqs_per_s": 217.09515803093547
+    },
+    "server_resources": {
+      "rss_mb_start": 671.9375,
+      "rss_mb_end": 671.984375,
+      "rss_mb_peak": 671.984375,
+      "cpu_time_s_delta": 0.21693699199999994
+    }
+  },
+  {
+    "batch_size": 2,
+    "n_requests": 10,
+    "n_warmup": 3,
+    "max_length": 128,
+    "normalize": true,
+    "url": "http://127.0.0.1:8003/embed",
+    "latency_ms": {
+      "p50": 7.286103995284066,
+      "p90": 7.680800330126658,
+      "p99": 7.856443168711849,
+      "avg": 7.186520996037871
+    },
+    "throughput": {
+      "texts_per_s": 277.45440089409345,
+      "reqs_per_s": 138.72720044704673
+    },
+    "server_resources": {
+      "rss_mb_start": 672.828125,
+      "rss_mb_end": 672.90625,
+      "rss_mb_peak": 672.90625,
+      "cpu_time_s_delta": 0.36073139199999993
+    }
+  },
+  {
+    "batch_size": 4,
+    "n_requests": 10,
+    "n_warmup": 3,
+    "max_length": 128,
+    "normalize": true,
+    "url": "http://127.0.0.1:8003/embed",
+    "latency_ms": {
+      "p50": 11.764312483137473,
+      "p90": 13.242437521694228,
+      "p99": 13.629156306269579,
+      "avg": 12.00340399518609
+    },
+    "throughput": {
+      "texts_per_s": 332.5209651843094,
+      "reqs_per_s": 83.13024129607734
+    },
+    "server_resources": {
+      "rss_mb_start": 673.140625,
+      "rss_mb_end": 673.375,
+      "rss_mb_peak": 673.375,
+      "cpu_time_s_delta": 0.5979456639999996
+    }
+  },
+  {
+    "batch_size": 8,
+    "n_requests": 10,
+    "n_warmup": 3,
+    "max_length": 128,
+    "normalize": true,
+    "url": "http://127.0.0.1:8003/embed",
+    "latency_ms": {
+      "p50": 18.795582960592583,
+      "p90": 19.752258277731016,
+      "p99": 20.185301117016934,
+      "avg": 18.570991489104927
+    },
+    "throughput": {
+      "texts_per_s": 430.1353724221172,
+      "reqs_per_s": 53.76692155276465
+    },
+    "server_resources": {
+      "rss_mb_start": 673.546875,
+      "rss_mb_end": 673.90625,
+      "rss_mb_peak": 673.90625,
+      "cpu_time_s_delta": 0.9330455999999998
+    }
+  },
+  {
+    "batch_size": 16,
+    "n_requests": 10,
+    "n_warmup": 3,
+    "max_length": 128,
+    "normalize": true,
+    "url": "http://127.0.0.1:8003/embed",
+    "latency_ms": {
+      "p50": 28.981874987948686,
+      "p90": 31.03376729413867,
+      "p99": 31.706390171311796,
+      "avg": 29.344224999658763
+    },
+    "throughput": {
+      "texts_per_s": 544.7580444102795,
+      "reqs_per_s": 34.04737777564247
+    },
+    "server_resources": {
+      "rss_mb_start": 674.390625,
+      "rss_mb_end": 674.8125,
+      "rss_mb_peak": 674.8125,
+      "cpu_time_s_delta": 1.4469374719999992
+    }
+  }
+]
