@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 inference_pipeline_hw3/
+
+# Model artifacts
+models/onnx/
+*.onnx
+*.onnx.data
